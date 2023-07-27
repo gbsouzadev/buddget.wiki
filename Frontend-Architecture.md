@@ -3,7 +3,7 @@ Basic representation of the APP
 ```mermaid
 graph 
 subgraph "Context Diagram" 
-    User(User) -- Interacts --> App[React/Redux/Router App]
+    User(User) -- Interacts --> App[SPA]
     App -- Fetches Data --> API[API Services]
 end
 subgraph "Container Diagram" 
