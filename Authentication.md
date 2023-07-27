@@ -50,7 +50,7 @@ sequenceDiagram
 1. The Reducer changes state according to the result (either user logged in state or error state)
 1. The Store passes this new state to the LoginScreen Component.
 1. The Login Component responds to this new state (either logging the user in or showing an error).
-1. If login is successful, react-router redirects the user to a new route, such as /profile.
+1. If login is successful, LoginScreen Component redirects the user to a new route on react-router, such as /profile.
 
 ## Backend
 
