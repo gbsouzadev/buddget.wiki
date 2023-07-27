@@ -42,7 +42,7 @@ sequenceDiagram
 
 1. A user navigates to the /login page.
 1. The react-router is responsible for rendering the LoginScreen Component.
-1. The React LoginScreen Component dispatches a Redux action for login.
+1. The React LoginScreen Component dispatches a Redux action for login when user submits the form.
 1. The action changes the state to loading and updates the component showing loading behaviour.
 1. The same action sends API request with user credentials.
 1. Receive the response from the Backend API.
