@@ -37,7 +37,7 @@ sequenceDiagram
     Actions-->>Reducers: Success/Failure action passed to Reducers
     Reducers->>Store: New state (success or error state) returned to Store
     Store-->>React: Updates the Login Component (Logged in or show error)
-    React->>Router: If user info present on the store, redirects to different route (e.g., /profile)
+    React->>Router: Redirects to different route (e.g., /profile)
 ```
 
 1. A user navigates to the /login page.
