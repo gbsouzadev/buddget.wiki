@@ -1,4 +1,4 @@
-Basic representation of the components involved on the APP
+Basic representation of the APP
 
 ```mermaid
 graph 
